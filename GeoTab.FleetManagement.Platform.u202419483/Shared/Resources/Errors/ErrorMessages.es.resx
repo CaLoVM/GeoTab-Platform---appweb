@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <data name="GenericError" xml:space="preserve">
+    <value>Ocurrió un error.</value>
+  </data>
+    <data name="OperationCancelled" xml:space="preserve">
+    <value>La operación fue cancelada.</value>
+  </data>
+    <data name="DatabaseError" xml:space="preserve">
+    <value>Ocurrió un error de base de datos al procesar la operación.</value>
+  </data>
+    <data name="InternalServerError" xml:space="preserve">
+    <value>Ocurrió un error interno inesperado en el servidor.</value>
+  </data>
+    <data name="VehicleNotFound" xml:space="preserve">
+    <value>Vehículo no encontrado.</value>
+  </data>
+    <data name="VehicleUnderMaintenance" xml:space="preserve">
+    <value>El vehículo está en mantenimiento</value>
+  </data>
+    <data name="InvalidReportedAt" xml:space="preserve">
+    <value>ReportedAt no puede ser posterior a la fecha y hora actual.</value>
+  </data>
+</root>
